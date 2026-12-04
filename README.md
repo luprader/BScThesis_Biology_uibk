@@ -1,4 +1,4 @@
-# BscThesis_Biology_uibk
+# BScThesis_Biology_uibk
 ### Author: Lukas Prader
 
 ## Overview: 
